@@ -1,0 +1,14 @@
+D:\dev\mes_total\mes-machine\bin\Debug\net10.0\mes-machine.exe
+D:\dev\mes_total\mes-machine\bin\Debug\net10.0\mes-machine.deps.json
+D:\dev\mes_total\mes-machine\bin\Debug\net10.0\mes-machine.runtimeconfig.json
+D:\dev\mes_total\mes-machine\bin\Debug\net10.0\mes-machine.dll
+D:\dev\mes_total\mes-machine\bin\Debug\net10.0\mes-machine.pdb
+D:\dev\mes_total\mes-machine\obj\Debug\net10.0\mes-machine.GeneratedMSBuildEditorConfig.editorconfig
+D:\dev\mes_total\mes-machine\obj\Debug\net10.0\mes-machine.AssemblyInfoInputs.cache
+D:\dev\mes_total\mes-machine\obj\Debug\net10.0\mes-machine.AssemblyInfo.cs
+D:\dev\mes_total\mes-machine\obj\Debug\net10.0\mes-machine.csproj.CoreCompileInputs.cache
+D:\dev\mes_total\mes-machine\obj\Debug\net10.0\mes-machine.dll
+D:\dev\mes_total\mes-machine\obj\Debug\net10.0\refint\mes-machine.dll
+D:\dev\mes_total\mes-machine\obj\Debug\net10.0\mes-machine.pdb
+D:\dev\mes_total\mes-machine\obj\Debug\net10.0\mes-machine.genruntimeconfig.cache
+D:\dev\mes_total\mes-machine\obj\Debug\net10.0\ref\mes-machine.dll
